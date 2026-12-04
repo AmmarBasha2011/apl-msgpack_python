@@ -1,0 +1,20 @@
+{
+  "name": "msgpack_python",
+  "package": "msgpack-python",
+  "version": "1.0.0",
+  "title": "مكتبة msgpack_python — مكتبة msgpack للغة APL للغة APL",
+  "description": "مكتبة msgpack للغة APL. كلمات عربية للغة APL تلف حزمة msgpack.",
+  "entry": "msgpack_python_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "msgpack-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "msgpack_python"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-msgpack_python"
+}
