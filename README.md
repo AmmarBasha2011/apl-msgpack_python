@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة msgpack_python للغة APL
 
 مكتبة msgpack للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `msgpack`.
